@@ -1,0 +1,19 @@
+<!doctype html>
+<html>
+<head>
+    <title>Chatbot</title>
+    <link rel="stylesheet" href="static/chat.css">
+</head>
+<body>
+    <h2>Chatbot Interface</h2>
+    <form method="post">
+        <input type="text" name="query" placeholder="Enter your query" required style="width:400px;">
+        <input type="submit" value="Send">
+    </form>
+    <a href="/logout">Logout</a>
+    {% if response %}
+    <h3>Response:</h3>
+    <pre>{{ response | safe }}</pre>
+    {% endif %}
+</body>
+</html>
